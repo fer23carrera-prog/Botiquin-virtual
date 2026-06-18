@@ -1,0 +1,86 @@
+body{
+    margin:0;
+    font-family:'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #eef2f7, #f8fafc);
+    color:#0f172a;
+}
+
+/* barra superior */
+.top-bar{
+    background: rgba(255,255,255,0.9);
+    backdrop-filter: blur(10px);
+    padding:20px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    border-bottom:1px solid #dbeafe;
+}
+
+.top-bar h1{
+    margin:0;
+    font-size:28px;
+    color:#334155;
+}
+
+/* botón */
+.btn-volver{
+    text-decoration:none;
+    background:#64748b;
+    color:white;
+    padding:10px 15px;
+    border-radius:10px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.btn-volver:hover{
+    background:#475569;
+}
+
+/* contenedor */
+.contenedor{
+    max-width:1000px;
+    margin:auto;
+    padding:40px;
+}
+
+/* imagen */
+.img-principal{
+    display:block;
+    margin:20px auto;
+    width:230px;
+    border-radius:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.12);
+}
+
+/* tarjetas */
+.card{
+    background:white;
+    border-radius:20px;
+    padding:25px;
+    margin:20px 0;
+    box-shadow:0 8px 20px rgba(0,0,0,0.08);
+    border-left:6px solid #64748b;
+}
+
+.card h2{
+    color:#334155;
+}
+
+/* info */
+.highlight{
+    border-left:6px solid #22c55e;
+    background:#f0fdf4;
+}
+
+/* advertencia */
+.emergency{
+    border-left:6px solid #f59e0b;
+    background:#fffbeb;
+}
+
+/* texto */
+p,li{
+    font-size:18px;
+    line-height:1.7;
+}

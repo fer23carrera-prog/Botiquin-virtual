@@ -1,0 +1,83 @@
+body{
+    margin:0;
+    font-family: 'Segoe UI', sans-serif;
+    background: radial-gradient(circle at top, #0f172a, #1e3a8a);
+    color:white;
+}
+
+/* Barra superior */
+.top-bar{
+    background: rgba(255,255,255,0.08);
+    backdrop-filter: blur(10px);
+    padding:20px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    border-bottom:1px solid rgba(255,255,255,0.1);
+}
+
+.top-bar h1{
+    margin:0;
+    font-size:28px;
+}
+
+.btn-volver{
+    text-decoration:none;
+    background:#38bdf8;
+    color:#001018;
+    padding:10px 15px;
+    border-radius:10px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.btn-volver:hover{
+    background:#0ea5e9;
+}
+
+/* Contenedor */
+.contenedor{
+    max-width:1000px;
+    margin:auto;
+    padding:40px;
+}
+
+/* Imagen */
+.img-principal{
+    display:block;
+    margin:20px auto;
+    width:220px;
+    border-radius:20px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.5);
+}
+
+/* Tarjetas */
+.card{
+    background: rgba(255,255,255,0.08);
+    border:1px solid rgba(255,255,255,0.15);
+    border-radius:20px;
+    padding:25px;
+    margin:20px 0;
+    backdrop-filter: blur(10px);
+}
+
+.card h2{
+    color:#38bdf8;
+}
+
+/* Emergencia */
+.emergency{
+    border-left:6px solid #ef4444;
+    background: rgba(239,68,68,0.1);
+}
+
+/* Recomendaciones */
+.highlight{
+    border-left:6px solid #facc15;
+    background: rgba(250,204,21,0.1);
+}
+
+p,li{
+    font-size:18px;
+    line-height:1.7;
+}
